@@ -27,6 +27,7 @@ pipeline {
          stage('Build Container') {
                     steps {
                         sh 'docker run exam1 '
+                        sh ' docker stop exam1'
                     }
                 }
     }
