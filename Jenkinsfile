@@ -26,7 +26,7 @@ pipeline {
         }
          stage('Build Container') {
                     steps {
-                       sh 'docker run --rm exam1'
+                       sh 'docker run exam1'
                     }
                 }
     }
