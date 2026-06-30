@@ -5,9 +5,5 @@ package org.example;
 public class Main {
     public static void main(String[] args) throws InterruptedException {
         System.out.println("Application Started");
-
-        while (true) {
-            Thread.sleep(10000);
-        }
     }
 }
